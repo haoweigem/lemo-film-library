@@ -1,0 +1,33 @@
+{
+ "sig": "6a61a9749e3e15eb",
+ "fps": 24.0,
+ "dur": 44.074,
+ "w": 1280,
+ "h": 720,
+ "notes": [
+  "still at 6.61s (blurred) \u2192 6.26s",
+  "still at 16.31s (cut/dissolve) \u2192 17.01s",
+  "still at 26.00s (cut/dissolve) \u2192 26.26s",
+  "still at 35.70s (cut/dissolve) \u2192 34.76s"
+ ],
+ "posters": [
+  1280,
+  1920
+ ],
+ "stills": [
+  6.26,
+  17.01,
+  26.26,
+  34.76
+ ],
+ "stills_v": 2,
+ "grid": [
+  10,
+  224,
+  126,
+  44,
+  1.0
+ ],
+ "sprite_q": 78,
+ "sprite_bytes": 122870
+}

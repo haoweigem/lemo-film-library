@@ -1,0 +1,30 @@
+{
+ "sig": "a746fc251df2ec5e",
+ "fps": 60.0,
+ "dur": 50.6,
+ "w": 1280,
+ "h": 720,
+ "notes": [
+  "still at 29.85s (blurred): no clean frame within 2.5 s, kept"
+ ],
+ "posters": [
+  1280,
+  1920
+ ],
+ "stills": [
+  7.59,
+  18.72,
+  29.76,
+  40.99
+ ],
+ "stills_v": 2,
+ "grid": [
+  10,
+  224,
+  126,
+  50,
+  1.0
+ ],
+ "sprite_q": 78,
+ "sprite_bytes": 130856
+}

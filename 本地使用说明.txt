@@ -1,0 +1,4 @@
+Lemo-Opuscar 本地电影资料库（克隆自 lemomo-ai.github.io/lemo-opuscar，2026-11-29 建）
+- 内容：99 种风格、15 大类、205 个页面，中英双语（中文入口 zh/index.html），演示片 101 条已全部本地化（films/），离线可看。
+- 打开方式：在本文件夹里运行 python3 -m http.server 8901，然后浏览器打开 http://127.0.0.1:8901/zh/
+- 许可：演示片/海报 CC BY 4.0；风格文档 CC BY-NC（非商业）。

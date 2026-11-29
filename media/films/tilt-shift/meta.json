@@ -1,0 +1,31 @@
+{
+ "sig": "fd1bdf85463d2db0",
+ "fps": 24.0,
+ "dur": 38.016,
+ "w": 1280,
+ "h": 720,
+ "notes": [
+  "still at 14.07s (cut/dissolve) \u2192 14.26s",
+  "still at 30.79s (cut/dissolve) \u2192 29.51s"
+ ],
+ "posters": [
+  1280,
+  1920
+ ],
+ "stills": [
+  5.7,
+  14.26,
+  22.43,
+  29.51
+ ],
+ "stills_v": 2,
+ "grid": [
+  10,
+  192,
+  108,
+  38,
+  1.0
+ ],
+ "sprite_q": 66,
+ "sprite_bytes": 144998
+}

@@ -1,0 +1,24 @@
+{
+ "sig": "0d21cb7bb7c895f9",
+ "fps": 30.0,
+ "dur": 17.6,
+ "w": 1280,
+ "h": 720,
+ "notes": [
+  "poster: the 960 poster matched the film at 17.01s; cut at 1920 from the 1080p master"
+ ],
+ "posters": [
+  1280,
+  1920
+ ],
+ "stills": [],
+ "grid": [
+  10,
+  224,
+  126,
+  17,
+  1.0
+ ],
+ "sprite_q": 78,
+ "sprite_bytes": 41498
+}
